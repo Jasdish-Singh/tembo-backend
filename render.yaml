@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: tembo-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: WATSONX_API_KEY
+        sync: false
+      - key: WATSONX_URL
+        sync: false
+      - key: WATSONX_PROJECT_ID
+        sync: false
+      - key: IBM_EIS_API_KEY
+        sync: false
+      - key: IBM_EIS_BASE_URL
+        sync: false

@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"name": "Sabie Dam"}, "geometry": {"type": "Point", "coordinates": [31.52, -24.92]}},
+    {"type": "Feature", "properties": {"name": "Crocodile River"}, "geometry": {"type": "Point", "coordinates": [31.88, -25.35]}},
+    {"type": "Feature", "properties": {"name": "Olifants West"}, "geometry": {"type": "Point", "coordinates": [31.25, -23.55]}},
+    {"type": "Feature", "properties": {"name": "Letaba Junction"}, "geometry": {"type": "Point", "coordinates": [31.42, -23.85]}},
+    {"type": "Feature", "properties": {"name": "Shingwedzi Pan"}, "geometry": {"type": "Point", "coordinates": [31.78, -22.75]}},
+    {"type": "Feature", "properties": {"name": "Skukuza Water Hole"}, "geometry": {"type": "Point", "coordinates": [31.59, -24.99]}},
+    {"type": "Feature", "properties": {"name": "Lower Sabie"}, "geometry": {"type": "Point", "coordinates": [31.90, -25.12]}},
+    {"type": "Feature", "properties": {"name": "Satara Plains"}, "geometry": {"type": "Point", "coordinates": [31.78, -24.38]}},
+    {"type": "Feature", "properties": {"name": "Orpen Dam"}, "geometry": {"type": "Point", "coordinates": [31.54, -24.48]}},
+    {"type": "Feature", "properties": {"name": "Mluwati"}, "geometry": {"type": "Point", "coordinates": [31.62, -24.68]}},
+    {"type": "Feature", "properties": {"name": "N'waswitshaka"}, "geometry": {"type": "Point", "coordinates": [31.45, -25.08]}},
+    {"type": "Feature", "properties": {"name": "South Waterbelt A"}, "geometry": {"type": "Point", "coordinates": [31.85, -25.08]}},
+    {"type": "Feature", "properties": {"name": "South Waterbelt B"}, "geometry": {"type": "Point", "coordinates": [31.92, -25.18]}},
+    {"type": "Feature", "properties": {"name": "South Waterbelt C"}, "geometry": {"type": "Point", "coordinates": [31.82, -25.25]}},
+    {"type": "Feature", "properties": {"name": "Nhlanguleni"}, "geometry": {"type": "Point", "coordinates": [31.65, -24.15]}}
+  ]
+}

@@ -1,0 +1,16 @@
+date,species,location_lat,location_lon,method,outcome
+2019-03-14,African elephant,-24.95,31.91,firearm,seized
+2020-01-11,African elephant,-25.06,31.88,firearm,seized
+2020-05-22,African elephant,-24.71,31.79,firearm,seized
+2021-02-28,African elephant,-24.93,31.92,firearm,seized
+2021-06-07,African elephant,-24.88,31.76,firearm,seized
+2022-03-03,African elephant,-25.11,31.93,firearm,seized
+2022-07-29,African elephant,-24.99,31.85,trap,ivory recovered
+2023-01-09,African elephant,-24.86,31.82,firearm,seized
+2023-05-17,African elephant,-25.03,31.96,firearm,seized
+2024-08-08,African elephant,-24.78,31.73,firearm,seized
+2019-09-09,Loxodonta africana,-24.90,31.94,pitfall,ivory recovered
+2020-12-01,African elephant,-23.92,31.76,firearm,seized
+2023-09-09,African elephant,-24.34,31.71,firearm,seized
+2024-02-02,African elephant,-24.55,31.93,firearm,seized
+2019-07-02,African elephant,-24.82,31.84,snare,rescued
